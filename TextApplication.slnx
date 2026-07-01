@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TextApplication/TextApplication.csproj" />
+  <Project Path="TextToolsLibrary/TextToolsLibrary.csproj" />
+</Solution>
